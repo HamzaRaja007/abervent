@@ -47,6 +47,6 @@ Animations stop for visitors whose device asks for reduced motion.
 
 - **Forms:** the quote and contact forms are design only. Connect them to a form service (for example Formspree, Netlify Forms or Web3Forms) by setting the `action` on each `<form>`.
 - **Links:** Yell, the Yell review link, and the Terms, Privacy and Trading terms links still point to `#`. Add the real addresses.
-- **Reviews:** the home page and kitchen page have placeholder review text for RossanoM and Irene D. Paste in their exact words.
+- **Reviews:** the kitchen page has placeholder review text for Irene D. Paste in her exact words.
 - **NDCA logo:** the home page has a placeholder for the National Duct Cleaning Academy logo.
 - **Photos:** the equipment photos are AI generated. Swap in real photos of the team and kit when you have them.
