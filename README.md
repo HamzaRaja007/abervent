@@ -43,10 +43,14 @@ Animations stop for visitors whose device asks for reduced motion.
 2. Under **Source**, pick **Deploy from a branch**, then branch `main` and folder `/ (root)`.
 3. Save. The site goes live at `https://<your-user>.github.io/abervent/` in a minute or two.
 
+## Notes
+
+- This is a **concept demo** of a proposed redesign. The footer on every page says so.
+- Reviews are real customer reviews from Abervent's current site and Yell profile, quoted word for word.
+- The email shown is Abervent's current address (aldgordon@btinternet.com), because it works today. Swap it for a domain address such as hello@abervent.co.uk once that inbox exists.
+- Legal links (terms, privacy, trading terms) were removed until Abervent supplies real wording. Add them back in the footer when ready.
+
 ## Still to do before going live
 
 - **Forms:** the quote and contact forms are design only. Connect them to a form service (for example Formspree, Netlify Forms or Web3Forms) by setting the `action` on each `<form>`.
-- **Links:** Yell, the Yell review link, and the Terms, Privacy and Trading terms links still point to `#`. Add the real addresses.
-- **Reviews:** the kitchen page has placeholder review text for Irene D. Paste in her exact words.
-- **NDCA logo:** the home page has a placeholder for the National Duct Cleaning Academy logo.
 - **Photos:** the equipment photos are AI generated. Swap in real photos of the team and kit when you have them.
